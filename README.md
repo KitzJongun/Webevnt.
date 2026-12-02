@@ -18,26 +18,85 @@ Sistem manajemen event dengan arsitektur terpisah total:
 - JDK 21
 - Maven 3.9+ **atau** gunakan Maven Wrapper yang sudah disertakan (`mvnw.cmd`)
 
-## 2. Setup Database
+## 2. Database
 
-Jalankan MySQL dari XAMPP, lalu:
+Seluruh data aplikasi (user, event, tamu, tiket, dan pembayaran) disimpan dalam satu database **MySQL** bawaan XAMPP dengan nama **`uprak_event`**.
+
+| Item | Nilai |
+|---|---|
+| DBMS | MySQL / MariaDB (XAMPP) |
+| Nama database | `uprak_event` |
+| Host : Port | `127.0.0.1:3306` |
+| User | `root` |
+| Password | *(kosong, default XAMPP)* |
+| Charset / Collation | `utf8mb4` / `utf8mb4_unicode_ci` |
+| Engine | InnoDB |
+| Konfigurasi | `backend-laravel/.env` (prefix `DB_`) |
+
+> Jika MySQL memakai password lain, sesuaikan `DB_USERNAME` dan `DB_PASSWORD` di `backend-laravel/.env`.
+
+### Membuat Database
+
+Jalankan MySQL dari XAMPP, lalu buat database:
 
 ```powershell
 C:\xampp\mysql\bin\mysql.exe -u root -e "CREATE DATABASE IF NOT EXISTS uprak_event CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
 ```
 
-Skema SQL lengkap tersedia di:
-
-```text
-backend-laravel/database/event_management.sql
-```
-
-Cara yang disarankan tetap memakai migration + seeder Laravel:
+Cara yang disarankan memakai migration + seeder Laravel (membuat seluruh tabel sekaligus mengisi data contoh):
 
 ```powershell
 cd C:\xampp\htdocs\uprak-web\backend-laravel
+copy .env.example .env
+php artisan key:generate
 php artisan migrate:fresh --seed
 ```
+
+Alternatif tanpa Composer/Artisan adalah import dump SQL yang tersedia:
+
+| File | Isi |
+|---|---|
+| `backend-laravel/database/event_management.sql` | 4 tabel inti (`users`, `events`, `tamu`, `personal_access_tokens`) + 2 akun demo |
+| `backend-laravel/database/event_management_infinityfree.sql` | Versi untuk hosting InfinityFree |
+
+> Dump SQL hanya berisi skema inti. Untuk skema lengkap (22 tabel, termasuk kategori, wishlist, audit log, dan antrean email) gunakan `php artisan migrate --seed`.
+
+### Tabel Utama
+
+| Tabel | Fungsi |
+|---|---|
+| `users` | Akun admin & petugas (`role`: `admin` / `petugas`) |
+| `events` | Katalog event: judul, slug, kategori, tanggal, harga, kuota, gambar |
+| `categories` | Daftar kategori event |
+| `tamu` | Data tamu/tiket: `ticket_code`, `qr_token`, status kehadiran & pembayaran |
+| `payment_methods` | Metode pembayaran (transfer, QRIS, DANA, OVO, GoPay) |
+| `wishlists` | Event yang disimpan/difavoritkan pengunjung |
+| `articles` | Artikel/berita yang tampil di frontend |
+| `contact_messages` | Pesan dari form kontak |
+| `audit_logs` | Riwayat aktivitas admin/petugas |
+| `city_images` | Gambar kota untuk halaman depan |
+| `bracelet_orders` | Pesanan gelang event |
+| `bracelet_descriptions` | Deskripsi/varian gelang |
+| `bracelet_settings` | Pengaturan fitur gelang |
+
+Tabel infrastruktur Laravel: `sessions`, `cache`, `cache_locks`, `jobs`, `job_batches`, `failed_jobs`, `personal_access_tokens`, `password_reset_tokens`, `email_queue`.
+
+### Relasi Penting
+
+- `events` **1 — N** `tamu` lewat `tamu.event_id` (hapus event → tamu ikut terhapus).
+- `users` **1 — N** `tamu` lewat `tamu.checked_in_by` (petugas yang melakukan check-in; jika user dihapus → `NULL`).
+- `users` **1 — N** `personal_access_tokens` untuk token Sanctum.
+- `tamu.ticket_code` dan `tamu.qr_token` (UUID) bersifat unik.
+- Status kehadiran `tamu.status`: `belum_hadir` / `hadir`.
+- Status pembayaran `tamu.payment_status`: `pending` / `paid` / `failed` / `refunded`.
+
+### Data Awal (Seeder)
+
+`php artisan migrate --seed` menjalankan `UserSeeder`, `EventSeeder`, dan `TamuSeeder`:
+
+- 2 akun demo (admin & petugas)
+- 11 event contoh
+- Beberapa tamu contoh untuk pengujian check-in
 
 Akun demo:
 
@@ -45,6 +104,25 @@ Akun demo:
 |---|---|---|
 | Admin | `admin@eventku.test` | `admin123` |
 | Petugas | `petugas@eventku.test` | `petugas123` |
+
+### Reset Database
+
+Perintah berikut menghapus seluruh tabel lalu membuat ulang dari nol beserta data contoh:
+
+```powershell
+php artisan migrate:fresh --seed
+```
+
+> Hati-hati: semua data lama akan hilang.
+
+### Troubleshooting Database
+
+| Gejala | Penyebab & solusi |
+|---|---|
+| `SQLSTATE[HY000] [2002] Connection refused` | MySQL belum berjalan — start MySQL di XAMPP Control Panel |
+| `Unknown database 'uprak_event'` | Database belum dibuat — jalankan perintah `CREATE DATABASE` di atas |
+| `Access denied for user 'root'` | Password MySQL berbeda — sesuaikan `DB_PASSWORD` di `.env` |
+| Tabel tidak lengkap setelah import dump | Dump hanya membuat 4 tabel inti — jalankan `php artisan migrate` |
 
 ## 2.1 Menjalankan Semua Layanan Sekaligus (disarankan)
 
