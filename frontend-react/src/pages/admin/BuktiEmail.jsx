@@ -131,7 +131,7 @@ export default function BuktiEmail() {
   };
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <div>
       <PageHeader
         title="Email Bukti Transaksi"
         description="Antrean pengiriman PDF bukti transaksi (berisi QR Code check-in) ke email pemesan."

@@ -111,7 +111,7 @@ export default function CityImages() {
   };
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <div>
       <PageHeader
         title="Foto Kota"
         description="Unggah foto ikonik tiap kota untuk kartu Jelajah regional di beranda."

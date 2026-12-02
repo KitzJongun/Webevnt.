@@ -148,7 +148,7 @@ export default function BraceletPage() {
   if (error) return <div className="mx-auto max-w-xl px-4 py-16"><ErrorState message={error} onRetry={() => window.location.reload()} /></div>;
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <div>
       <PageHeader
         title="Konten Gelang QRIS"
         description="Atur foto dan deskripsi yang tampil di halaman Tiket Gelang publik."

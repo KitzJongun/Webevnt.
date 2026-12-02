@@ -45,7 +45,7 @@ export default function AuditLogs() {
   };
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <div>
       <PageHeader title="Audit Log" description="Jejak perubahan penting yang dilakukan di panel." />
 
       <form onSubmit={apply} className="mb-5 flex flex-wrap gap-3  border border-ink/20 bg-paper  p-4 shadow-sm">

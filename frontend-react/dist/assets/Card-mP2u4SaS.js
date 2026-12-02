@@ -1,1 +1,0 @@
-import{i as e}from"./index-IFQIu29q.js";var t=e();function n({children:e,className:n=``,padding:r=`p-5`,...i}){return(0,t.jsx)(`div`,{className:`border border-ink/20 bg-paper ${r} ${n}`,...i,children:e})}export{n as t};

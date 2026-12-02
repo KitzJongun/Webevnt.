@@ -72,7 +72,7 @@ export default function Users() {
   };
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <div>
       <PageHeader title="Manajemen Pengguna" description="Kelola peran pengguna dan penugasan event." />
 
       <form onSubmit={apply} className="mb-5 grid gap-3  border border-ink/20 bg-paper  p-4 shadow-sm sm:grid-cols-[1.4fr_1fr_auto_auto]">

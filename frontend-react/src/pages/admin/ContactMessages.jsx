@@ -99,7 +99,7 @@ export default function ContactMessages() {
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <div>
       <PageHeader title="Pesan Masuk" description="Pesan dari halaman Hubungi Kami. Balas lewat email pengirim." />
 
       <div className="mb-6 grid gap-3 sm:grid-cols-3">
