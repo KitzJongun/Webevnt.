@@ -1,0 +1,5 @@
+target/
+.idea/
+*.iml
+emails/*.html
+!emails/.gitkeep

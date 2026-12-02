@@ -1,0 +1,176 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Event;
+use Illuminate\Database\Seeder;
+
+class EventSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $events = [
+            [
+                'title' => 'Jakarta Music Fest 2026',
+                'slug' => 'jakarta-music-fest-2026',
+                'category' => 'Musik',
+                'location' => 'Istora Senayan, Jakarta',
+                'days' => 14,
+                'time' => '19:00',
+                'price' => 350000,
+                'quota' => 500,
+                'is_featured' => true,
+                'image_url' => 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Malam penuh energi bersama deretan musisi papan atas Indonesia. Nikmati panggung megah, tata cahaya spektakuler, dan pengalaman konser yang tak terlupakan bersama ribuan penggemar musik.',
+            ],
+            [
+                'title' => 'Dewa 19 Reunion Night',
+                'slug' => 'dewa-19-reunion-night',
+                'category' => 'Musik',
+                'location' => 'Indonesia Convention Exhibition, Tangerang',
+                'days' => 30,
+                'time' => '20:00',
+                'price' => 450000,
+                'quota' => 800,
+                'is_featured' => false,
+                'image_url' => 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Bernostalgia dengan lagu-lagu legendaris Dewa 19 dalam satu malam spesial. Rasakan atmosfer konser penuh emosi dan nyanyikan hits favorit Anda bersama seluruh penonton.',
+            ],
+            [
+                'title' => 'Liga Basket Nasional: Final',
+                'slug' => 'liga-basket-nasional-final',
+                'category' => 'Olahraga',
+                'location' => 'Gelora Bung Karno, Jakarta',
+                'days' => 7,
+                'time' => '18:30',
+                'price' => 150000,
+                'quota' => 1200,
+                'is_featured' => true,
+                'image_url' => 'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Saksikan duel sengit dua tim terbaik Indonesia dalam laga final Liga Basket Nasional. Dukungan langsung dari tribun akan menjadi energi tambahan bagi para pemain.',
+            ],
+            [
+                'title' => 'Tech Innovation Summit 2026',
+                'slug' => 'tech-innovation-summit-2026',
+                'category' => 'Teknologi',
+                'location' => 'Jakarta Convention Center, Jakarta',
+                'days' => 21,
+                'time' => '09:00',
+                'price' => 250000,
+                'quota' => 600,
+                'is_featured' => true,
+                'image_url' => 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Konferensi teknologi tahunan yang mempertemukan founder, engineer, dan pemimpin industri. Ikuti keynote inspiratif, workshop praktis, serta sesi networking dengan komunitas teknologi Indonesia.',
+            ],
+            [
+                'title' => 'Jakarta Marathon 2026',
+                'slug' => 'jakarta-marathon-2026',
+                'category' => 'Olahraga',
+                'location' => 'Monumen Nasional, Jakarta',
+                'days' => 45,
+                'time' => '05:00',
+                'price' => 100000,
+                'quota' => 3000,
+                'is_featured' => false,
+                'image_url' => 'https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Lari melintasi ikon-ikon kota Jakarta bersama ribuan pelari dari berbagai daerah. Tersedia kategori 5K, 10K, dan full marathon dengan rute yang sudah bersertifikasi.',
+            ],
+            [
+                'title' => 'Seni Rupa: Warna Nusantara',
+                'slug' => 'seni-rupa-warna-nusantara',
+                'category' => 'Seni',
+                'location' => 'Museum MACAN, Jakarta',
+                'days' => 10,
+                'time' => '10:00',
+                'price' => 75000,
+                'quota' => 250,
+                'is_featured' => true,
+                'image_url' => 'https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Pameran seni rupa kontemporer yang menampilkan karya perupa muda dari berbagai daerah. Jelajahi narasi warna, budaya, dan identitas Nusantara dalam instalasi yang imersif.',
+            ],
+            [
+                'title' => 'Startup Connect Business Forum',
+                'slug' => 'startup-connect-business-forum',
+                'category' => 'Bisnis',
+                'location' => 'The Ritz-Carlton, Jakarta',
+                'days' => 18,
+                'time' => '13:00',
+                'price' => 300000,
+                'quota' => 350,
+                'is_featured' => false,
+                'image_url' => 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Forum bisnis untuk para founder, investor, dan profesional muda. Dapatkan insight tentang pendanaan, pertumbuhan bisnis, dan strategi membangun produk yang berkelanjutan.',
+            ],
+            [
+                'title' => 'Stand Up Comedy Night',
+                'slug' => 'stand-up-comedy-night',
+                'category' => 'Hiburan',
+                'location' => 'Balai Kartini, Jakarta',
+                'days' => 12,
+                'time' => '19:30',
+                'price' => 125000,
+                'quota' => 400,
+                'is_featured' => false,
+                'image_url' => 'https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Malam penuh tawa bersama komika-komika terbaik tanah air. Materi segar, cerita relatable, dan interaksi langsung dengan penonton siap membuat malam Anda lebih ringan.',
+            ],
+            [
+                'title' => 'Wayang Kontemporer: Sang Kala',
+                'slug' => 'wayang-kontemporer-sang-kala',
+                'category' => 'Budaya',
+                'location' => 'Taman Ismail Marzuki, Jakarta',
+                'days' => 35,
+                'time' => '19:00',
+                'price' => 85000,
+                'quota' => 300,
+                'is_featured' => false,
+                'image_url' => 'https://images.unsplash.com/photo-1605648916319-cf082f7524a1?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Pertunjukan wayang yang memadukan tradisi dan teknologi visual modern. Kisah Sang Kala dibawakan dengan pendekatan kontemporer untuk generasi baru pencinta budaya.',
+            ],
+            [
+                'title' => 'Konser Akustik Senja',
+                'slug' => 'konser-akustik-senja',
+                'category' => 'Musik',
+                'location' => 'Taman Budaya, Bandung',
+                'days' => 5,
+                'time' => '17:00',
+                'price' => 180000,
+                'quota' => 220,
+                'is_featured' => false,
+                'image_url' => 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=80',
+                'description' => 'Nikmati petikan gitar dan vokal hangat dalam konser akustik outdoor saat matahari terbenam. Suasana intim dengan kapasitas terbatas untuk pengalaman mendengarkan yang lebih dekat.',
+            ],
+        ];
+
+        $organizers = [
+            'jakarta-music-fest-2026' => 'Jakarta Music Production',
+            'dewa-19-reunion-night' => 'Aquarius Musikindo',
+            'liga-basket-nasional-final' => 'PB Perbasi',
+            'tech-innovation-summit-2026' => 'TechID Community',
+            'jakarta-marathon-2026' => 'Jakarta Running Club',
+            'seni-rupa-warna-nusantara' => 'Museum MACAN',
+            'startup-connect-business-forum' => 'Startup Indonesia',
+            'stand-up-comedy-night' => 'Comedy Club Jakarta',
+            'wayang-kontemporer-sang-kala' => 'TIM Jakarta',
+            'konser-akustik-senja' => 'Senja Sounds',
+        ];
+
+        foreach ($events as $event) {
+            Event::query()->updateOrCreate(
+                ['slug' => $event['slug']],
+                [
+                    'title' => $event['title'],
+                    'description' => $event['description'],
+                    'category' => $event['category'],
+                    'location' => $event['location'],
+                    'organizer' => $organizers[$event['slug']] ?? 'Eventku Official',
+                    'event_date' => now()->addDays($event['days'])->setTimeFromTimeString($event['time']),
+                    'price' => $event['price'],
+                    'quota' => $event['quota'],
+                    'image_url' => $event['image_url'],
+                    'is_featured' => $event['is_featured'],
+                ],
+            );
+        }
+    }
+}

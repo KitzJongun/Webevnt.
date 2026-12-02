@@ -1,0 +1,167 @@
+﻿[2026-11-30T15:23:02.0157539+07:00] Starting Java Service...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-11-30T15:23:05.542+07:00  INFO 1296 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Starting JavaServiceApplication v1.0.0 using Java 21.0.13 with PID 1296 (C:\xampp\htdocs\uprak-web - Salin (2)\java-service\target\java-service-1.0.0.jar started by LENOVO in C:\xampp\htdocs\uprak-web - Salin (2)\java-service)
+2026-11-30T15:23:05.547+07:00  INFO 1296 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T15:23:09.474+07:00  INFO 1296 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-11-30T15:23:09.516+07:00  INFO 1296 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-30T15:23:09.517+07:00  INFO 1296 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-11-30T15:23:09.614+07:00  INFO 1296 --- [eventku-java-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-30T15:23:09.617+07:00  INFO 1296 --- [eventku-java-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3856 ms
+2026-11-30T15:23:11.067+07:00  INFO 1296 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-11-30T15:23:11.124+07:00  INFO 1296 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Started JavaServiceApplication in 7.164 seconds (process running for 9.027)
+2026-11-30T15:23:11.282+07:00  INFO 1296 --- [eventku-java-service] [0.0-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-30T15:23:11.282+07:00  INFO 1296 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-30T15:23:11.284+07:00  INFO 1296 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[2026-11-30T15:25:16.0156610+07:00] Starting Java Service...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-11-30T15:25:19.524+07:00  INFO 29396 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Starting JavaServiceApplication v1.0.0 using Java 21.0.13 with PID 29396 (C:\xampp\htdocs\uprak-web - Salin (2)\java-service\target\java-service-1.0.0.jar started by LENOVO in C:\xampp\htdocs\uprak-web - Salin (2)\java-service)
+2026-11-30T15:25:19.530+07:00  INFO 29396 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-30T15:25:23.103+07:00  INFO 29396 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-11-30T15:25:23.145+07:00  INFO 29396 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-30T15:25:23.145+07:00  INFO 29396 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-11-30T15:25:23.225+07:00  INFO 29396 --- [eventku-java-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-30T15:25:23.227+07:00  INFO 29396 --- [eventku-java-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3473 ms
+2026-11-30T15:25:24.694+07:00  INFO 29396 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-11-30T15:25:24.735+07:00  INFO 29396 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Started JavaServiceApplication in 7.265 seconds (process running for 8.66)
+2026-11-30T15:25:25.048+07:00  INFO 29396 --- [eventku-java-service] [0.0-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-30T15:25:25.048+07:00  INFO 29396 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-30T15:25:25.051+07:00  INFO 29396 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-11-30T16:17:48.975+07:00  INFO 29396 --- [eventku-java-service] [0.0-8081-exec-5] c.e.j.service.EmailSimulationService     : SIMULASI EMAIL | to=gantengriejs@gmail.com | ticket=EVT-4UHKRXPI | event=Seni Rupa: Warna Nusantara | preview=C:\xampp\htdocs\uprak-web - Salin (2)\java-service\emails\20261130-161748-948-EVT-4UHKRXPI.html
+[2026-12-01T17:55:44.9275513+07:00] Starting Java Service...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-12-01T17:55:49.894+07:00  INFO 16476 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Starting JavaServiceApplication v1.0.0 using Java 21.0.13 with PID 16476 (C:\xampp\htdocs\uprak-web - Salin (2)\java-service\target\java-service-1.0.0.jar started by LENOVO in C:\xampp\htdocs\uprak-web - Salin (2)\java-service)
+2026-12-01T17:55:49.901+07:00  INFO 16476 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T17:55:54.523+07:00  INFO 16476 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-01T17:55:54.572+07:00  INFO 16476 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T17:55:54.572+07:00  INFO 16476 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T17:55:54.665+07:00  INFO 16476 --- [eventku-java-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T17:55:54.668+07:00  INFO 16476 --- [eventku-java-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4363 ms
+2026-12-01T17:55:55.690+07:00  INFO 16476 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-01T17:55:55.804+07:00  INFO 16476 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Started JavaServiceApplication in 8.523 seconds (process running for 10.469)
+2026-12-01T20:32:25.436+07:00  INFO 16476 --- [eventku-java-service] [0.0-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T20:32:25.455+07:00  INFO 16476 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T20:32:25.818+07:00  INFO 16476 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 94 ms
+[2026-12-01T21:09:36.3472853+07:00] Java Service berhenti (exit -1). Restart dalam 5 detik...
+[2026-12-01T21:09:41.4485001+07:00] Starting Java Service...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-12-01T21:09:45.923+07:00  INFO 21312 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Starting JavaServiceApplication v1.0.0 using Java 21.0.13 with PID 21312 (C:\xampp\htdocs\uprak-web - Salin (2)\java-service\target\java-service-1.0.0.jar started by LENOVO in C:\xampp\htdocs\uprak-web - Salin (2)\java-service)
+2026-12-01T21:09:45.930+07:00  INFO 21312 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T21:09:50.599+07:00  INFO 21312 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-01T21:09:50.648+07:00  INFO 21312 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T21:09:50.649+07:00  INFO 21312 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T21:09:50.716+07:00  INFO 21312 --- [eventku-java-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T21:09:50.718+07:00  INFO 21312 --- [eventku-java-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4576 ms
+2026-12-01T21:09:52.478+07:00  INFO 21312 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-01T21:09:52.769+07:00  INFO 21312 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Started JavaServiceApplication in 8.85 seconds (process running for 11.181)
+2026-12-01T21:09:54.969+07:00  INFO 21312 --- [eventku-java-service] [0.0-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T21:09:54.969+07:00  INFO 21312 --- [eventku-java-service] [0.0-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T21:09:54.971+07:00  INFO 21312 --- [eventku-java-service] [0.0-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+[2026-12-01T21:12:34.9535387+07:00] Java Service berhenti (exit -1). Restart dalam 5 detik...
+[2026-12-01T21:12:39.9632366+07:00] Starting Java Service...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-12-01T21:12:43.365+07:00  INFO 2044 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Starting JavaServiceApplication v1.0.0 using Java 21.0.13 with PID 2044 (C:\xampp\htdocs\uprak-web - Salin (2)\java-service\target\java-service-1.0.0.jar started by LENOVO in C:\xampp\htdocs\uprak-web - Salin (2)\java-service)
+2026-12-01T21:12:43.381+07:00  INFO 2044 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T21:12:47.667+07:00  INFO 2044 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-01T21:12:47.714+07:00  INFO 2044 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T21:12:47.715+07:00  INFO 2044 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T21:12:47.809+07:00  INFO 2044 --- [eventku-java-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T21:12:47.813+07:00  INFO 2044 --- [eventku-java-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4207 ms
+2026-12-01T21:12:49.036+07:00  INFO 2044 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-01T21:12:49.131+07:00  INFO 2044 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Started JavaServiceApplication in 7.404 seconds (process running for 9.01)
+2026-12-01T21:12:49.641+07:00  INFO 2044 --- [eventku-java-service] [0.0-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T21:12:49.642+07:00  INFO 2044 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T21:12:49.644+07:00  INFO 2044 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+[2026-12-01T21:24:10.7437194+07:00] Java Service berhenti (exit -1). Restart dalam 5 detik...
+[2026-12-01T21:24:15.7695951+07:00] Starting Java Service...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-12-01T21:24:21.200+07:00  INFO 15984 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Starting JavaServiceApplication v1.0.0 using Java 21.0.13 with PID 15984 (C:\xampp\htdocs\uprak-web - Salin (2)\java-service\target\java-service-1.0.0.jar started by LENOVO in C:\xampp\htdocs\uprak-web - Salin (2)\java-service)
+2026-12-01T21:24:21.208+07:00  INFO 15984 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T21:24:29.195+07:00  INFO 15984 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-01T21:24:29.471+07:00  INFO 15984 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T21:24:29.472+07:00  INFO 15984 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-01T21:24:29.788+07:00  INFO 15984 --- [eventku-java-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T21:24:29.796+07:00  INFO 15984 --- [eventku-java-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 8303 ms
+2026-12-01T21:24:40.829+07:00  INFO 15984 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-01T21:24:40.961+07:00  INFO 15984 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Started JavaServiceApplication in 22.557 seconds (process running for 25.086)
+2026-12-01T21:24:46.281+07:00  INFO 15984 --- [eventku-java-service] [0.0-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T21:24:46.282+07:00  INFO 15984 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T21:24:46.286+07:00  INFO 15984 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+[2026-12-02T02:51:12.8471753+07:00] Java Service berhenti (exit 1073807364). Restart dalam 5 detik...
+[2026-12-02T09:09:46.6362635+07:00] Starting Java Service...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-12-02T09:09:49.669+07:00  INFO 20748 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Starting JavaServiceApplication v1.0.0 using Java 21.0.13 with PID 20748 (C:\xampp\htdocs\uprak-web - Salin (2)\java-service\target\java-service-1.0.0.jar started by LENOVO in C:\xampp\htdocs\uprak-web - Salin (2)\java-service)
+2026-12-02T09:09:49.681+07:00  INFO 20748 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T09:09:54.678+07:00  INFO 20748 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-02T09:09:54.732+07:00  INFO 20748 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T09:09:54.734+07:00  INFO 20748 --- [eventku-java-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-02T09:09:54.838+07:00  INFO 20748 --- [eventku-java-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-02T09:09:54.841+07:00  INFO 20748 --- [eventku-java-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4654 ms
+2026-12-02T09:09:56.074+07:00  INFO 20748 --- [eventku-java-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-02T09:09:56.118+07:00  INFO 20748 --- [eventku-java-service] [           main] c.e.javaservice.JavaServiceApplication   : Started JavaServiceApplication in 7.898 seconds (process running for 9.179)
+2026-12-02T10:00:33.334+07:00  INFO 20748 --- [eventku-java-service] [0.0-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T10:00:33.388+07:00  INFO 20748 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-02T10:00:33.470+07:00  INFO 20748 --- [eventku-java-service] [0.0-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 79 ms
+[2026-12-02T10:36:16.7004266+07:00] Starting Java Service...
